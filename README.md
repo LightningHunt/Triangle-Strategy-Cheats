@@ -1,11 +1,11 @@
 # Triangle‑Strategy‑Cheats
 
 <div align="center">
- <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-b45309?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <a href="https://github.com/varnishscreenretort5/DSDD/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-b45309?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
  <br>
- <a href="#-workflows--usage"><img src="https://img.shields.io/badge/ARCHIVE-READY-0369a1?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DEFAULTS-INCLUDED-0f766e?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=161b22" alt="DEFAULTS"></a>
+ <a href="#-workflows--usage"><img src="https://img.shields.io/badge/DOWNLOAD-0369a1?style=for-the-badge&logo=docker&logoColor=white&labelColor=161b22" alt="ARCHIVE"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-0f766e?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=161b22" alt="DEFAULTS"></a>
  <br>
- <a href="#-workflows--usage"><img src="https://img.shields.io/badge/WORKFLOW-GUIDE-e11d48?style=for-the-badge&logo=terminal&logoColor=white&labelColor=161b22" alt="WORKFLOW"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/PROFILES-ISOLATED-0d9488?style=for-the-badge&logo=git&logoColor=white&labelColor=161b22" alt="PROFILES"></a>
+ <a href="#-workflows--usage"><img src="https://img.shields.io/badge/DOWNLOAD-e11d48?style=for-the-badge&logo=terminal&logoColor=white&labelColor=161b22" alt="WORKFLOW"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-0d9488?style=for-the-badge&logo=git&logoColor=white&labelColor=161b22" alt="PROFILES"></a>
 </div>
 
 **Triangle‑Strategy‑Cheats** is a lightweight, community‑driven repository that collects, documents, and shares a curated set of in‑game adjustments for the *Triangle Strategy* title. The aim is to give players a deeper understanding of the mechanics, enhance their strategic planning, and foster a collaborative environment where enthusiasts can discuss and refine techniques responsibly.
